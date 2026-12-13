@@ -4,9 +4,9 @@
 **Python Backend Engineer**  
 
 <p>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=protonmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:abduqosimov717@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=protonmail&logoColor=white" alt="Email" /></a>
   <a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/zephyrPr1me"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 </div>
 
