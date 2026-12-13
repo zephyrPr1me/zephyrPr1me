@@ -1,7 +1,7 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=120&section=header&text=Abduqosimov%20Diyorbek&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Header banner" />
-  
-**Python Backend Engineer**  
+
+**Python Backend Engineer**
 
 <p>
   <a href="mailto:abduqosimov717@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=protonmail&logoColor=white" alt="Email" /></a>
@@ -21,6 +21,10 @@
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
 </div>
 
+## Featured Projects
 
+### [Resume AI Insight](https://github.com/zephyrPr1me/resume-ai)
+AI-powered resume analysis and optimization with a FastAPI backend and Next.js frontend.
 
-</div>
+### [AlgoTracker](https://github.com/zephyrPr1me/AlgoTracker)
+A competitive programming dashboard for tracking progress across LeetCode, Codewars, and Codeforces.
